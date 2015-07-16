@@ -14,7 +14,7 @@ Uses Tkinter.
 
 ![](https://raw.githubusercontent.com/hammerhorn/hammerhorn-jive/master/images/tk_goban.png)
 ***
-####printwave.c**
+####printwave.c
 inspired by the classic `BASIC` program by David Ahl.
 ***
 #### run2.py
